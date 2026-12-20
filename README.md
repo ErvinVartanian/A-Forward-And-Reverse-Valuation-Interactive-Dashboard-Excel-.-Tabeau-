@@ -1,3 +1,5 @@
+<img width="2464" height="1067" alt="image" src="https://github.com/user-attachments/assets/088f26bb-9441-4ffb-9fb5-ff6f517ca05b" />
+
 NVIDIA: What's Already Priced In?
 A Forward and Reverse Valuation Dashboard
 
