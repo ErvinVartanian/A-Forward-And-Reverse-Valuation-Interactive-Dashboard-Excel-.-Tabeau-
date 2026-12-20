@@ -5,7 +5,7 @@ A Forward and Reverse Valuation Dashboard
 
 An interactive Tableau dashboard that values NVIDIA two ways. Forward mode asks what the stock is worth based on your assumptions. Reverse mode asks how much growth NVIDIA must deliver to earn your target return from today's price.
 
-Live dashboard: https://public.tableau.com/app/profile/ervin.vartanian/viz/ISNVIDIACHEAPAForwardAndReverseValuation/NVDAWhatspricedIn?publish=yes
+Live dashboard: https://public.tableau.com/app/profile/ervin.vartanian/viz/ISNVIDIACHEAPAForwardAndReverseValuation/NVDAWhatspricedIn 
 
 At $137.43 (December 17, 2026), NVIDIA trades at roughly 15 times its trailing earnings, even though its revenue more than doubled in its latest quarter. This dashboard asks what the market is actually expecting, and what happens if those expectations are wrong.
 
